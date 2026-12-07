@@ -1,0 +1,34 @@
+/* from planner-weekly-jan-2027.html */
+:where(.pg-weekly) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:28px 34px 34px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-weekly) .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
+:where(.pg-weekly) .top{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:stretch}
+:where(.pg-weekly) .mini h2{font-family:'Caveat Brush',cursive;font-weight:400;font-size:34px;text-align:center;color:var(--pink);text-shadow:2px 2px 0 var(--yellow);margin-bottom:8px;line-height:1.1}
+:where(.pg-weekly) .mg{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:13px;font-weight:500;row-gap:2px}
+:where(.pg-weekly) .mg span{padding:3px 0;height:26px;display:grid;place-items:center}
+:where(.pg-weekly) .mg .dw{font-weight:600;border-bottom:2px solid var(--ink);margin-bottom:4px}
+:where(.pg-weekly) .mg .off{color:var(--faint)}
+:where(.pg-weekly) .mg .wk{background:var(--blush);font-weight:600}
+:where(.pg-weekly) .focus{border:2.5px solid var(--ink);border-radius:20px;background:var(--sun);box-shadow:4px 4px 0 var(--yellow);min-height:190px}
+:where(.pg-weekly) .day{border-bottom:3px solid var(--ink);padding-bottom:6px;min-height:200px;display:flex;flex-direction:column}
+:where(.pg-weekly) .dh{display:flex;align-items:baseline;gap:14px;margin-bottom:4px}
+:where(.pg-weekly) .dh b{font-family:'Caveat Brush',cursive;font-weight:400;font-size:46px;line-height:1}
+:where(.pg-weekly) .dh span{font-family:'Caveat Brush',cursive;font-size:28px;padding:0 14px;border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink)}
+:where(.pg-weekly) .c-pink .dh b{color:var(--pink)}
+:where(.pg-weekly) .c-pink .dh span{background:var(--blush)}
+:where(.pg-weekly) .c-teal .dh b{color:var(--teal)}
+:where(.pg-weekly) .c-teal .dh span{background:var(--mint)}
+:where(.pg-weekly) .c-orange .dh b{color:var(--orange)}
+:where(.pg-weekly) .c-orange .dh span{background:var(--peach)}
+:where(.pg-weekly) .c-yellow .dh b{color:#E59A00}
+:where(.pg-weekly) .c-yellow .dh span{background:var(--sun)}
+:where(.pg-weekly) .day.we .dh span{background:var(--pink);color:#fff}
+:where(.pg-weekly) .lines{flex:1;min-height:120px;background-image:linear-gradient(var(--line) 1.5px,transparent 1.5px);background-size:100% 30px;background-position:0 28px}
+:where(.pg-weekly) .day.off{opacity:.5;border-bottom-color:var(--faint)}
+:where(.pg-weekly) .day.off .dh b{color:#b9b3a6}
+:where(.pg-weekly) .day.off .dh span{background:var(--paper2);color:#8a857a;box-shadow:none;border-color:var(--faint)}
+:where(.pg-weekly) .day.off .lines{background:repeating-linear-gradient(135deg,var(--paper),var(--paper) 8px,var(--sun2) 8px,var(--sun2) 10px);border-radius:10px}
+@media(max-width:900px){
+:where(.pg-weekly) .grid{grid-template-columns:1fr}
+:where(.pg-weekly) .top{grid-template-columns:1fr}
+:where(.pg-weekly) .page{padding:20px 14px}
+}

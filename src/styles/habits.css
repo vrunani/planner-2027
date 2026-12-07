@@ -1,0 +1,23 @@
+/* from planner-habit-tracker.html */
+:where(.pg-habits) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:30px 34px 36px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-habits) .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+:where(.pg-habits) .head h1{font-family:'Caveat Brush',cursive;font-weight:400;font-size:46px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+:where(.pg-habits) .scroll{overflow-x:auto;padding-bottom:6px}
+:where(.pg-habits) .tracker{min-width:900px;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:4px 4px 0 var(--teal)}
+:where(.pg-habits) .hd,:where(.pg-habits) .row{display:grid;grid-template-columns:170px repeat(31,minmax(0,1fr))}
+:where(.pg-habits) .hd{background:var(--yellow);border-bottom:2.5px solid var(--ink);font-weight:600;font-size:13px}
+:where(.pg-habits) .hd span{text-align:center;padding:9px 0;border-left:1.5px solid rgb(var(--ink-rgb) / .25)}
+:where(.pg-habits) .hd .lab{border-left:none;text-align:left;padding-left:14px;font-family:'Caveat Brush',cursive;font-weight:400;font-size:20px;padding-top:6px}
+:where(.pg-habits) .row{height:46px;border-bottom:1.5px solid var(--line)}
+:where(.pg-habits) .row:last-child{border-bottom:none}
+:where(.pg-habits) .row span{border-left:1.5px solid var(--line)}
+:where(.pg-habits) .row .name{border-left:none;border-right:2px solid var(--ink)}
+:where(.pg-habits) .t-pink .name{background:var(--blush)}
+:where(.pg-habits) .t-yellow .name{background:var(--sun)}
+:where(.pg-habits) .t-teal .name{background:var(--mint)}
+:where(.pg-habits) .t-orange .name{background:var(--peach)}
+:where(.pg-habits) .row .c:nth-child(even){background:var(--paper2)}
+@media(max-width:800px){
+:where(.pg-habits) .page{padding:20px 14px}
+:where(.pg-habits) .head h1{font-size:36px}
+}

@@ -1,0 +1,12 @@
+/* from planner-monthly-brain-dump.html */
+:where(.pg-dump) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:30px 34px 36px;box-shadow:6px 6px 0 var(--ink);min-height:calc(100vh - 90px);display:flex;flex-direction:column}
+:where(.pg-dump) .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+:where(.pg-dump) .head h1{font-family:'Caveat Brush',cursive;font-weight:400;font-size:46px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+@media(max-width:720px){
+:where(.pg-dump) .page{padding:20px 14px}
+:where(.pg-dump) .head h1{font-size:34px}
+}
+:where(.pg-dump) .grid{flex:1;min-height:520px;border:2.5px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--teal);
+background-color:var(--paper);
+background-image:linear-gradient(rgba(24,179,166,.28) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(24,179,166,.28) 1.5px,transparent 1.5px);
+background-size:28px 28px;background-position:-1px -1px}

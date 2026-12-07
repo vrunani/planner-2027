@@ -1,0 +1,41 @@
+/* from planner-yearly-goals-jar.html */
+:where(.pg-goals) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:20px 34px 26px;box-shadow:6px 6px 0 var(--ink);position:relative;overflow:hidden}
+:where(.pg-goals) .spark{position:absolute}
+:where(.pg-goals) .jarwrap{max-width:1120px;margin:0 auto;position:relative;display:flex;flex-direction:column;align-items:center}
+:where(.pg-goals) .rays{margin-bottom:-6px}
+:where(.pg-goals) .lid{position:relative;z-index:2;width:56%;height:62px;border:2.5px solid var(--ink);border-radius:20px 20px 12px 12px;background:repeating-linear-gradient(90deg,var(--pink) 0 16px,#ff7aa6 16px 20px);box-shadow:4px 4px 0 var(--ink);display:grid;place-items:center}
+:where(.pg-goals) .label{font-family:'Caveat Brush',cursive;font-size:46px;line-height:1;background:var(--cream);border:2.5px solid var(--ink);border-radius:12px;padding:4px 36px 6px;transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink);display:flex;align-items:center;gap:10px}
+:where(.pg-goals) .neck{width:50%;height:30px;border:2.5px solid var(--ink);border-top:none;border-bottom:none;background:rgba(214,244,239,.55);margin-top:-4px}
+:where(.pg-goals) .jar{position:relative;width:100%;border:3px solid var(--ink);border-radius:70px;padding:34px 36px 52px;background:linear-gradient(180deg,rgba(214,244,239,.55),rgba(214,244,239,.25));box-shadow:6px 6px 0 var(--teal)}
+:where(.pg-goals) .jar::before{content:"";position:absolute;left:22px;top:60px;bottom:70px;width:12px;border-radius:8px;background:rgb(var(--paper-rgb) / .9)}
+:where(.pg-goals) .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+:where(.pg-goals) .card{flex:0 0 calc((100% - 44px)/3);border:2.5px solid var(--ink);border-radius:18px;padding:12px 18px 12px}
+:where(.pg-goals) .card h2{display:flex;align-items:center;gap:12px;font-family:'Caveat Brush',cursive;font-weight:400;font-size:28px;line-height:1;margin-bottom:6px}
+:where(.pg-goals) .pink{background:var(--blush)}
+:where(.pg-goals) .teal{background:#BFEFE9}
+:where(.pg-goals) .yellow{background:var(--sun)}
+:where(.pg-goals) .purple{background:var(--lilac)}
+:where(.pg-goals) .mint{background:#CDEFEA}
+:where(.pg-goals) .card.pink{box-shadow:4px 4px 0 var(--pink)}
+:where(.pg-goals) .card.teal{box-shadow:4px 4px 0 var(--teal)}
+:where(.pg-goals) .card.yellow{box-shadow:4px 4px 0 var(--yellow)}
+:where(.pg-goals) .card.purple{box-shadow:4px 4px 0 var(--purple)}
+:where(.pg-goals) .card.mint{box-shadow:4px 4px 0 var(--orange)}
+:where(.pg-goals) ul{list-style:none}
+:where(.pg-goals) li{display:flex;align-items:center;gap:12px;height:36px;border-bottom:1.5px solid rgb(var(--ink-rgb) / .2)}
+:where(.pg-goals) li:last-child{border-bottom:none}
+:where(.pg-goals) li i{flex:none;width:18px;height:18px;border:2.5px solid var(--ink);border-radius:6px;background:var(--paper)}
+:where(.pg-goals) li span{flex:1}
+:where(.pg-goals) .bow{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%)}
+:where(.pg-goals) .tag{margin-top:44px;font-family:'Caveat Brush',cursive;font-size:36px;text-align:center}
+@media(max-width:1000px){
+:where(.pg-goals) .card{flex-basis:calc((100% - 22px)/2)}
+:where(.pg-goals) .lid{width:80%}
+}
+@media(max-width:640px){
+:where(.pg-goals) .card{flex-basis:100%}
+:where(.pg-goals) .jar{padding:24px 16px 50px;border-radius:40px}
+:where(.pg-goals) .label{font-size:32px;padding:4px 18px 6px}
+:where(.pg-goals) .page{padding:16px 12px}
+:where(.pg-goals) .jar::before{display:none}
+}

@@ -1,0 +1,30 @@
+/* from planner-january-2027.html */
+:where(.pg-month) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:28px 34px 34px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-month) .head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+:where(.pg-month) .head .mo{font-family:'Caveat Brush',cursive;font-size:56px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+:where(.pg-month) .head .yr{font-family:'Caveat Brush',cursive;font-size:48px;line-height:1;color:var(--teal);text-shadow:3px 3px 0 var(--sun)}
+:where(.pg-month) .cal{display:grid;grid-template-columns:38px repeat(7,minmax(0,1fr));border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:5px 5px 0 var(--teal)}
+:where(.pg-month) .corner{background:var(--yellow);border-bottom:2.5px solid var(--ink)}
+:where(.pg-month) .dow{background:var(--yellow);border-bottom:2.5px solid var(--ink);border-left:1.5px solid rgb(var(--ink-rgb) / .3);text-align:center;padding:10px 0;font-weight:600;letter-spacing:1px;font-size:15px}
+:where(.pg-month) .wk{display:grid;place-items:center;border-top:1.5px solid var(--ink);border-right:2px solid var(--ink);font-size:14px;font-weight:600}
+:where(.pg-month) .wk span{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;letter-spacing:1px}
+:where(.pg-month) .wk.pink{background:var(--pink)}
+:where(.pg-month) .wk.teal{background:var(--teal)}
+:where(.pg-month) .wk.orange{background:var(--orange)}
+:where(.pg-month) .wk.yellow{background:var(--yellow)}
+:where(.pg-month) .wk.yellow span{color:var(--ink)}
+:where(.pg-month) .cell{min-height:128px;padding:8px 10px;border-top:1.5px solid var(--line);border-left:1.5px solid var(--line)}
+:where(.pg-month) .cell .n{font-size:15px;font-weight:600}
+:where(.pg-month) .cell.we{background:var(--blush2)}
+:where(.pg-month) .cell.we .n{color:var(--pink)}
+:where(.pg-month) .cell.blank{background:repeating-linear-gradient(135deg,var(--paper),var(--paper) 8px,var(--sun2) 8px,var(--sun2) 10px)}
+:where(.pg-month) .wk:first-of-type{border-top:none}
+@media(max-width:800px){
+:where(.pg-month) .page{padding:18px 10px}
+:where(.pg-month) .head .mo{font-size:40px}
+:where(.pg-month) .head .yr{font-size:34px}
+:where(.pg-month) .cell{min-height:84px;padding:5px}
+:where(.pg-month) .cell .n{font-size:13px}
+:where(.pg-month) .dow{font-size:11px;letter-spacing:0}
+:where(.pg-month) .cal{grid-template-columns:28px repeat(7,minmax(0,1fr))}
+}

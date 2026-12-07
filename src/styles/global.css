@@ -1,0 +1,23 @@
+/* Shared design tokens and top bar, taken from the UI files */
+:root{--cream:#FFFBF0;--ink:#1d1d1d;--pink:#FF4F8B;--yellow:#FFB81F;--teal:#18B3A6;--orange:#FF7A45;--blush:#FFE3EC;--sun:#FFF0C2;--mint:#D6F4EF;--peach:#FFE6D8;--line:#e4dccb;--lilac:#E6DAFB;--purple:#9B7BE0;--paper:#fff;--paper2:#FFFDF6;--paper-rgb:255 255 255;--ink-rgb:29 29 29;--sun2:#FFF6E0;--blush2:#FFF7FA;--faint:#c9c4b8;--muted:#6b665c;--icon:#1d1d1d;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Fredoka',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;padding:14px}
+button{font:inherit;color:inherit;cursor:pointer;border:2.5px solid var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}
+input,textarea,select{font:inherit;color:inherit}
+.topbar{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:-2px;position:relative;z-index:2}
+.quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--yellow);border:2.5px solid var(--ink);border-bottom:none;border-radius:18px 18px 0 0;padding:10px 14px}
+.icon-btn{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#1d1d1d;--icon:#1d1d1d}
+.sep{width:2px;height:22px;background:var(--ink);opacity:.35;margin:0 2px}
+.chip{border-radius:999px;padding:4px 14px;font-size:14px;font-weight:500}
+.chip.pink{background:var(--pink);color:#fff}.chip.teal{background:var(--teal);color:#fff}.chip.orange{background:var(--orange);color:#fff}.chip.purple{background:var(--purple);color:#fff}.chip.plain{background:var(--paper);font-size:12px}
+.months-nav{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:2.5px solid var(--ink);border-radius:16px 16px 0 0;border-bottom:none;padding:8px 16px 6px;font-size:15px;font-weight:500}
+.tab:nth-child(4n+1){background:var(--pink);color:#fff}
+.tab:nth-child(4n+2){background:var(--yellow)}
+.tab:nth-child(4n+3){background:var(--teal);color:#fff}
+.tab:nth-child(4n+4){background:var(--orange);color:#fff}
+.msel{display:flex;gap:6px;flex-wrap:wrap}
+.m{border:2px solid var(--ink);border-radius:999px;padding:3px 13px;font-size:14px;font-weight:500;background:var(--sun)}
+.m.on{background:var(--pink);color:#fff;box-shadow:2px 2px 0 var(--ink)}
+@media(max-width:800px){.tab{padding:6px 10px 4px;font-size:13px}}

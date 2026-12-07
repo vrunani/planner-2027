@@ -1,0 +1,30 @@
+/* from planner-index.html */
+:where(.pg-index) .page{display:grid;grid-template-columns:1fr 2px 1.25fr;gap:34px;align-items:center;background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:48px 44px;min-height:calc(100vh - 90px);position:relative;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-index) .divider{align-self:stretch;border-left:3px dotted var(--pink)}
+:where(.pg-index) .photo-wrap{display:grid;place-items:center}
+:where(.pg-index) .polaroid{position:relative;width:min(100%,340px);background:var(--paper);border:2.5px solid var(--ink);border-radius:10px;padding:16px 16px 54px;transform:rotate(-2.5deg);box-shadow:5px 5px 0 var(--teal)}
+:where(.pg-index) .tape{position:absolute;top:-18px;left:50%;width:120px;height:34px;transform:translateX(-50%) rotate(3deg);background:var(--yellow);border:2px solid var(--ink);opacity:.92}
+:where(.pg-index) .photo{aspect-ratio:3/4;border:2.5px dashed var(--ink);border-radius:6px;background:var(--blush);display:grid;place-items:center;text-align:center;font-family:'Caveat Brush',cursive;font-size:30px;color:var(--pink);line-height:1.1}
+:where(.pg-index) .caption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:'Caveat Brush',cursive;font-size:26px}
+:where(.pg-index) .index h1{font-family:'Caveat Brush',cursive;font-weight:400;font-size:64px;text-align:center;color:var(--pink);line-height:1;margin-bottom:6px;text-shadow:3px 3px 0 var(--yellow)}
+:where(.pg-index) .crown{display:block;text-align:center;font-size:26px;margin-bottom:10px}
+:where(.pg-index) .row{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:center;margin-top:26px}
+:where(.pg-index) .label{font-family:'Caveat Brush',cursive;font-size:28px;color:var(--ink)}
+:where(.pg-index) .pills{display:flex;flex-wrap:wrap;gap:8px}
+:where(.pg-index) .pill{border-radius:999px;padding:6px 18px;font-size:15px;font-weight:500;background:var(--sun)}
+:where(.pg-index) .pill.big{font-size:17px;padding:9px 24px;box-shadow:3px 3px 0 var(--ink)}
+:where(.pg-index) .row.top .pills{gap:12px}
+:where(.pg-index) .pill.p1{background:var(--pink);color:#fff}
+:where(.pg-index) .pill.p2{background:var(--teal);color:#fff}
+:where(.pg-index) .pill.p3{background:var(--yellow)}
+:where(.pg-index) .pill.p4{background:var(--orange);color:#fff}
+:where(.pg-index) .grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+:where(.pg-index) .grid6 .pill{text-align:center;padding:6px 0;font-size:14px}
+:where(.pg-index) .habit .pill{background:var(--blush)}
+:where(.pg-index) .finance .pill{background:var(--sun)}
+:where(.pg-index) .reflect .pill{background:var(--mint)}
+@media(max-width:900px){
+:where(.pg-index) .page{grid-template-columns:1fr;padding:34px 20px;gap:30px}
+:where(.pg-index) .divider{border-left:none;border-top:3px dotted var(--pink);height:0;min-height:0}
+:where(.pg-index) .row{grid-template-columns:1fr;gap:8px}
+}

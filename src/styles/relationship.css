@@ -1,0 +1,40 @@
+/* from planner-relationship-tracker.html */
+:where(.pg-relationship) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:30px 34px 36px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-relationship) .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+:where(.pg-relationship) .head h1{font-family:'Caveat Brush',cursive;font-weight:400;font-size:46px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+:where(.pg-relationship) .key{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;border:2.5px solid var(--ink);border-radius:999px;background:var(--sun);box-shadow:4px 4px 0 var(--yellow);padding:10px 26px;margin-bottom:24px}
+:where(.pg-relationship) .key h2{font-family:'Caveat Brush',cursive;font-weight:400;font-size:26px}
+:where(.pg-relationship) .lg{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px}
+:where(.pg-relationship) .lg i{width:18px;height:18px;border-radius:50%;border:2.5px solid var(--ink)}
+:where(.pg-relationship) .layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+:where(.pg-relationship) .calbox{border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:5px 5px 0 var(--teal)}
+:where(.pg-relationship) .dow{display:grid;grid-template-columns:repeat(7,1fr);background:var(--teal);color:#fff;font-weight:600;font-size:14px;letter-spacing:1px;border-bottom:2.5px solid var(--ink)}
+:where(.pg-relationship) .dow span{text-align:center;padding:9px 0}
+:where(.pg-relationship) .dg{display:grid;grid-template-columns:repeat(7,1fr)}
+:where(.pg-relationship) .dc,:where(.pg-relationship) .blank{min-height:88px;padding:6px 8px;border-top:1.5px solid var(--line);border-left:1.5px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+:where(.pg-relationship) .dg>:nth-child(7n+1){border-left:none}
+:where(.pg-relationship) .dg>:nth-child(-n+7){border-top:none}
+:where(.pg-relationship) .dc b{font-size:15px;font-weight:600}
+:where(.pg-relationship) .dc:nth-child(7n+6) b,:where(.pg-relationship) .dc:nth-child(7n) b{color:var(--pink)}
+:where(.pg-relationship) .blank{background:repeating-linear-gradient(135deg,var(--paper),var(--paper) 8px,var(--sun2) 8px,var(--sun2) 10px)}
+:where(.pg-relationship) .dots{display:grid;grid-template-columns:repeat(3,14px);gap:4px 6px}
+:where(.pg-relationship) .dots i{width:14px;height:14px;border-radius:50%;border:2.5px solid;background:var(--paper)}
+:where(.pg-relationship) .logbox{border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:5px 5px 0 var(--pink);background:var(--blush)}
+:where(.pg-relationship) .lt{font-family:'Caveat Brush',cursive;font-size:28px;background:var(--pink);color:#fff;padding:8px 18px;border-bottom:2.5px solid var(--ink)}
+:where(.pg-relationship) .lh,:where(.pg-relationship) .lr{display:grid;grid-template-columns:62px 1fr 92px}
+:where(.pg-relationship) .lh{background:var(--sun);border-bottom:2px solid var(--ink);font-weight:600;font-size:14px;text-align:center}
+:where(.pg-relationship) .lh span{padding:7px 0}
+:where(.pg-relationship) .lh span+span,:where(.pg-relationship) .lr span+span{border-left:1.5px solid rgb(var(--ink-rgb) / .3)}
+:where(.pg-relationship) .lr{height:50px;border-bottom:1.5px solid rgb(var(--ink-rgb) / .18)}
+:where(.pg-relationship) .lr:last-child{border-bottom:none}
+@media(max-width:1000px){
+:where(.pg-relationship) .layout{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+:where(.pg-relationship) .page{padding:20px 12px}
+:where(.pg-relationship) .head h1{font-size:34px}
+:where(.pg-relationship) .key{border-radius:22px;padding:12px 16px}
+:where(.pg-relationship) .dc,:where(.pg-relationship) .blank{min-height:70px;padding:4px}
+:where(.pg-relationship) .dots{grid-template-columns:repeat(3,10px);gap:3px}
+:where(.pg-relationship) .dots i{width:10px;height:10px;border-width:2px}
+}

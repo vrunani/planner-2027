@@ -1,0 +1,21 @@
+/* from planner-monthly-reflections.html */
+:where(.pg-reflect) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:30px 34px 36px;box-shadow:6px 6px 0 var(--ink);min-height:calc(100vh - 90px);display:flex;flex-direction:column}
+:where(.pg-reflect) .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+:where(.pg-reflect) .head h1{font-family:'Caveat Brush',cursive;font-weight:400;font-size:46px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+@media(max-width:720px){
+:where(.pg-reflect) .page{padding:20px 14px}
+:where(.pg-reflect) .head h1{font-size:34px}
+}
+:where(.pg-reflect) .cols{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+:where(.pg-reflect) .col{display:flex;flex-direction:column;gap:14px}
+:where(.pg-reflect) .prompt{align-self:flex-start;font-family:'Caveat Brush',cursive;font-size:26px;border:2.5px solid var(--ink);border-radius:999px;padding:2px 20px;box-shadow:3px 3px 0 var(--ink)}
+:where(.pg-reflect) .col:nth-child(1) .prompt{background:var(--blush)}
+:where(.pg-reflect) .col:nth-child(2) .prompt{background:var(--sun)}
+:where(.pg-reflect) .col:nth-child(3) .prompt{background:var(--mint)}
+:where(.pg-reflect) .dots{flex:1;min-height:420px;border:2.5px solid var(--ink);border-radius:20px;background-image:radial-gradient(rgb(var(--ink-rgb) / .45) 1.2px,transparent 1.4px);background-size:20px 20px;background-position:10px 10px}
+:where(.pg-reflect) .col:nth-child(1) .dots{box-shadow:4px 4px 0 var(--pink)}
+:where(.pg-reflect) .col:nth-child(2) .dots{box-shadow:4px 4px 0 var(--yellow)}
+:where(.pg-reflect) .col:nth-child(3) .dots{box-shadow:4px 4px 0 var(--teal)}
+@media(max-width:900px){
+:where(.pg-reflect) .cols{grid-template-columns:1fr}
+}

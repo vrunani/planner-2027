@@ -1,0 +1,33 @@
+/* from planner-my-bucket-list-landscape.html */
+:where(.pg-bucket) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:24px 34px 22px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-bucket) .head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin-bottom:18px}
+:where(.pg-bucket) .head .l{justify-self:start}
+:where(.pg-bucket) .head .r{justify-self:end;display:flex;gap:10px;align-items:center}
+:where(.pg-bucket) .mid{text-align:center}
+:where(.pg-bucket) .title{display:inline-block;font-family:'Caveat Brush',cursive;font-size:50px;line-height:1;background:var(--pink);color:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:6px 44px 8px;box-shadow:4px 4px 0 var(--ink);text-shadow:2px 2px 0 var(--ink)}
+:where(.pg-bucket) .sub{font-family:'Caveat Brush',cursive;font-size:28px;margin-top:8px}
+:where(.pg-bucket) .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+:where(.pg-bucket) .col{display:flex;flex-direction:column;gap:10px}
+:where(.pg-bucket) .bk{display:flex;align-items:center;gap:14px}
+:where(.pg-bucket) .label{background:var(--paper);border:2.5px solid var(--ink);border-radius:12px;padding:6px 16px;text-align:center;line-height:1.15;transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink)}
+:where(.pg-bucket) .label b{display:block;font-family:'Caveat Brush',cursive;font-weight:400;font-size:26px}
+:where(.pg-bucket) .label span{font-size:13px;font-weight:500}
+:where(.pg-bucket) .card{border:2.5px dashed var(--ink);border-radius:20px;padding:10px 22px 12px;flex:1}
+:where(.pg-bucket) .pink .card{background:var(--blush);border-color:var(--pink)}
+:where(.pg-bucket) .yellow .card{background:var(--sun);border-color:var(--yellow)}
+:where(.pg-bucket) .teal .card{background:var(--mint);border-color:var(--teal)}
+:where(.pg-bucket) ul{list-style:none}
+:where(.pg-bucket) li{display:flex;align-items:center;gap:12px;height:42px;border-bottom:1.5px solid rgb(var(--ink-rgb) / .2)}
+:where(.pg-bucket) li:last-child{border-bottom:none}
+:where(.pg-bucket) li i{flex:none;width:20px;height:20px;border:2.5px solid var(--ink);border-radius:6px;background:var(--paper)}
+:where(.pg-bucket) li span{flex:1}
+:where(.pg-bucket) .foot{display:flex;align-items:flex-end;justify-content:space-between;margin-top:14px}
+:where(.pg-bucket) .pets{display:flex;align-items:flex-end;gap:0}
+:where(.pg-bucket) .pets svg:nth-child(2){margin-left:-26px}
+@media(max-width:900px){
+:where(.pg-bucket) .cols{grid-template-columns:1fr}
+:where(.pg-bucket) .head{grid-template-columns:1fr;justify-items:center}
+:where(.pg-bucket) .head .l,:where(.pg-bucket) .head .r{justify-self:center}
+:where(.pg-bucket) .title{font-size:38px;padding:6px 26px 8px}
+:where(.pg-bucket) .page{padding:18px 14px}
+}

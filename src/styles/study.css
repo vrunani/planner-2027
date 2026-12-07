@@ -1,0 +1,44 @@
+/* from planner-study.html */
+:where(.pg-study) .page{display:grid;grid-template-columns:300px minmax(0,1.5fr) minmax(0,1.1fr);gap:22px;align-items:start;background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:28px;box-shadow:6px 6px 0 var(--ink)}
+:where(.pg-study) .side{display:flex;flex-direction:column;gap:18px}
+:where(.pg-study) .date{display:flex;align-items:center;gap:10px;border:2.5px solid var(--ink);border-radius:999px;padding:8px 18px;background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+:where(.pg-study) .date b{font-family:'Caveat Brush',cursive;font-weight:400;font-size:24px;color:var(--pink)}
+:where(.pg-study) .date span{font-size:17px;font-weight:500;letter-spacing:.5px}
+:where(.pg-study) .week{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-weight:600;font-size:15px}
+:where(.pg-study) .week span{padding:4px 0;border-radius:999px}
+:where(.pg-study) .week .on{background:var(--pink);color:#fff}
+:where(.pg-study) .card{border:2.5px solid var(--ink);border-radius:20px;padding:16px;min-height:250px}
+:where(.pg-study) .card h3{display:flex;align-items:center;gap:8px;font-family:'Caveat Brush',cursive;font-weight:400;font-size:26px;margin-bottom:8px}
+:where(.pg-study) .dots{background-image:radial-gradient(var(--ink) 1.1px,transparent 1.3px);background-size:16px 24px;opacity:.9;height:calc(100% - 44px);min-height:190px}
+:where(.pg-study) .lines{background-image:linear-gradient(var(--line) 1.5px,transparent 1.5px);background-size:100% 28px;min-height:190px}
+:where(.pg-study) .priorities{background:var(--blush);box-shadow:4px 4px 0 var(--pink)}
+:where(.pg-study) .notes{background:var(--mint);box-shadow:4px 4px 0 var(--teal);min-height:330px}
+:where(.pg-study) .notes .lines{min-height:260px}
+:where(.pg-study) .tbl{border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:4px 4px 0 var(--orange)}
+:where(.pg-study) .th,:where(.pg-study) .tr{display:grid;grid-template-columns:44px 120px 1fr}
+:where(.pg-study) .th{background:var(--yellow);border-bottom:2.5px solid var(--ink);font-weight:600}
+:where(.pg-study) .th span{display:flex;align-items:center;justify-content:center;padding:10px 6px;border-right:2px solid var(--ink)}
+:where(.pg-study) .th span:last-child{border-right:none}
+:where(.pg-study) .tr{height:44px;border-bottom:1.5px solid var(--line)}
+:where(.pg-study) .tr span{border-right:1.5px solid var(--line)}
+:where(.pg-study) .tr span:last-child{border-right:none}
+:where(.pg-study) .tr:last-child{border-bottom:none}
+:where(.pg-study) .tr:nth-child(even){background:var(--paper2)}
+:where(.pg-study) .tt{border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:4px 4px 0 var(--teal)}
+:where(.pg-study) .tt-h{display:grid;grid-template-columns:62px repeat(6,1fr);background:var(--teal);color:#fff;border-bottom:2.5px solid var(--ink);font-weight:600;font-size:14px}
+:where(.pg-study) .tt-h span{text-align:center;padding:10px 0}
+:where(.pg-study) .tt-h .t{display:flex;align-items:center;justify-content:center;background:var(--paper);border-right:2px solid var(--ink)}
+:where(.pg-study) .tt-title{display:flex;align-items:center;gap:8px;padding:8px 14px;font-family:'Caveat Brush',cursive;font-size:24px;background:var(--sun);border-bottom:2.5px solid var(--ink)}
+:where(.pg-study) .hr{display:grid;grid-template-columns:62px repeat(6,1fr);height:44px;border-bottom:1.5px solid var(--line)}
+:where(.pg-study) .hr:last-child{border-bottom:none}
+:where(.pg-study) .hr .h{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;background:var(--blush);border-right:2px solid var(--ink)}
+:where(.pg-study) .hr span+span,:where(.pg-study) .hr .h+span{border-right:1.5px dashed var(--line)}
+:where(.pg-study) .hr span:last-child{border-right:none}
+@media(max-width:1250px){
+:where(.pg-study) .page{grid-template-columns:300px 1fr}
+:where(.pg-study) .tt{grid-column:1/-1}
+}
+@media(max-width:800px){
+:where(.pg-study) .page{grid-template-columns:1fr;padding:18px}
+:where(.pg-study) .th,:where(.pg-study) .tr{grid-template-columns:36px 90px 1fr}
+}
