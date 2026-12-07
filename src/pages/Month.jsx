@@ -25,12 +25,17 @@ export default function Month({ month }) {
   return (
     <Page name="month">
       <main className="page">
-        <div className="head"><span className="mo">{MONTHS[month - 1]}</span><span className="yr">{YEAR}</span></div>
-        <div className="tools">
-          <button disabled={busy(doc)} onClick={() => addSticker('birthday')}><CakeIcon /> add birthday</button>
-          <button disabled={busy(doc)} onClick={() => addSticker('important')}><StarIcon /> add important day</button>
-          <DocStatus docs={doc} />
-        </div>
+        <div className="head">
+  <div className="hl">
+    <span className="mo">{MONTHS[month - 1]}</span>
+    <div className="tools">
+      <button disabled={busy(doc)} onClick={() => addSticker('birthday')}><CakeIcon /> add birthday</button>
+      <button disabled={busy(doc)} onClick={() => addSticker('important')}><StarIcon /> add important day</button>
+      <DocStatus docs={doc} />
+    </div>
+  </div>
+  <span className="yr">{YEAR}</span>
+</div>
         <TextCanvas key={period} boxes={boxes} stickers={stickers} boxWidth={0.12} disabled={busy(doc)}
           onBoxes={(b) => save({ boxes: b })} onStickers={(s) => save({ stickers: s })}>
           <div className="cal">
