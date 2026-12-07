@@ -1,7 +1,7 @@
 /* from planner-january-2027.html */
 :where(.pg-month) .page{background:var(--paper);border:2.5px solid var(--ink);border-radius:0 28px 28px 28px;padding:28px 34px 34px;box-shadow:6px 6px 0 var(--ink)}
 :where(.pg-month) .head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
-:where(.pg-month) .head .mo{font-family:'Caveat Brush',cursive;font-size:56px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
+:where(.pg-month) .head .mo{font-family:'Caveat Brush',cursive;font-size:40px;line-height:1;color:var(--pink);text-shadow:3px 3px 0 var(--yellow)}
 :where(.pg-month) .head .yr{font-family:'Caveat Brush',cursive;font-size:48px;line-height:1;color:var(--teal);text-shadow:3px 3px 0 var(--sun)}
 :where(.pg-month) .cal{display:grid;grid-template-columns:38px repeat(7,minmax(0,1fr));border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:5px 5px 0 var(--teal)}
 :where(.pg-month) .corner{background:var(--yellow);border-bottom:2.5px solid var(--ink)}
@@ -28,3 +28,5 @@
 :where(.pg-month) .dow{font-size:11px;letter-spacing:0}
 :where(.pg-month) .cal{grid-template-columns:28px repeat(7,minmax(0,1fr))}
 }
+:where(.pg-month) .hl{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+:where(.pg-month) .hl .tools{margin-bottom:0}
