@@ -21,7 +21,7 @@
   // Set night mode before the page paints, so it never flashes white.
   try {
     var t = localStorage.getItem('planner:theme');
-    if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    if (t !== 'dark' && t !== 'light') t = 'light';
     document.documentElement.dataset.theme = t;
   } catch (e) {}
 </script>
